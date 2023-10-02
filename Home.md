@@ -13,14 +13,18 @@ Dit is bijvoorbeeld hoe ik het deed:
           " n m m m f f f "
           ;
       }
-'''
 
-'''
 header {
         background: green;
         grid-area: h;
       }
+
+
+
 '''
+
+
+
 
 
 
