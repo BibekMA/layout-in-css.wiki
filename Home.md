@@ -14,7 +14,8 @@ Dit is bijvoorbeeld hoe ik het deed:
           ;
       }
 
-'''CSS header {
+'''        display: grid;
+
         background: green;
         grid-area: h;
       }
