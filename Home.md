@@ -4,7 +4,16 @@ Dit zijn de basic layouts. Ik heb bij elke layout eigenlijke hetzelfde techniek 
 
 
 
+''' body {
+        display: grid;
+        grid-template-areas:
+          " h h h h h h h "
+          " n m m m f f f "
+          " n m m m f f f "
+          ;
+      }
 
+'''
 
 
 
