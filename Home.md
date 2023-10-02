@@ -2,7 +2,7 @@
 
 Dit zijn de basic layouts. Ik heb bij elke layout eigenlijke hetzelfde techniek gebruikt. Op het moment begrijp ik in CSS Grid de fr niet helemaal maar ik heb het op een andere manier gedaan en het werkt dus voorlopig blijf ik dit gebruiken...
 
-Dit is bijvoorbeeld hoe ik het deed: h staat voor header, n voor navaar, m voor main en f voor footer. 
+Dit is bijvoorbeeld hoe ik het deed: h staat voor header, n voor nav bar, m voor main en f voor footer. 
 
 ''' body CSS {
 
