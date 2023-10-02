@@ -1,6 +1,7 @@
-### Dit zijn de basic layouts. Ik heb bij elke layout eigenlijke hetzelfde techniek gebruikt. Op het moment begrijp ik in CSS Grid de fr niet helemaal maar ik heb het op een andere manier gedaan en het werkt dus voorlopig blijf ik dit gebruiken...
+### ------
 
-Dit is bijv, hoe ik het deed
+Dit zijn de basic layouts. Ik heb bij elke layout eigenlijke hetzelfde techniek gebruikt. Op het moment begrijp ik in CSS Grid de fr niet helemaal maar ik heb het op een andere manier gedaan en het werkt dus voorlopig blijf ik dit gebruiken...
+
 
 
 
