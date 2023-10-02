@@ -15,11 +15,18 @@ Dit is bijvoorbeeld hoe ik het deed:
       }
 '''
 
-'''   header {
+''' body CSS 
+  
+header {
         background: green;
         grid-area: h;
       }
+
+
 '''
+
+
+
 
 
 
