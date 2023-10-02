@@ -2,14 +2,7 @@
 
 Dit is bijv, hoe ik het deed
 
-body {
-        display: grid;
-        grid-template-areas:
-          " h h h h h h h "
-          " n m m m f f f "
-          " n m m m f f f "
-          ;
-      }
+
 
 
 
