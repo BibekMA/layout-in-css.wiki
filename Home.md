@@ -4,7 +4,7 @@ Dit zijn de basic layouts. Ik heb bij elke layout eigenlijke hetzelfde techniek 
 
 Dit is bijvoorbeeld hoe ik het deed:
 
-''' body {
+''' body CSS {
 
         display: grid;
         grid-template-areas:
