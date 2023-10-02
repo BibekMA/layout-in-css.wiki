@@ -14,13 +14,10 @@ Dit is bijvoorbeeld hoe ik het deed:
           ;
       }
 
-header {
+'''CSS header {
         background: green;
         grid-area: h;
       }
-
-
-
 '''
 
 
