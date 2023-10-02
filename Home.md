@@ -1,6 +1,26 @@
 ### Dit zijn de basic layouts. Ik heb bij elke layout eigenlijke hetzelfde techniek gebruikt. Op het moment begrijp ik in CSS Grid de fr niet helemaal maar ik heb het op een andere manier gedaan en het werkt dus voorlopig blijf ik dit gebruiken...
 
-(ze staan niet in volgorde)
+Dit is bijv, hoe ik het deed
+
+body {
+        display: grid;
+        grid-template-areas:
+          " h h h h h h h "
+          " n m m m f f f "
+          " n m m m f f f "
+          ;
+      }
+
+
+
+
+
+
+
+
+
+
+
 
 ![20231002_110540](https://github.com/BibekMA/layout-in-css/assets/144009662/ca81db87-e4f0-4986-8e95-6d37fcceb62f)
 ![20231002_110537](https://github.com/BibekMA/layout-in-css/assets/144009662/cde46674-680b-47d2-a980-10983f3c371a)
